@@ -9,6 +9,7 @@ def test_borrow():
 
 def test_return():
     books = {"1984", "Brave New World"}
+    assert borrow(books, "1984") is True
     assert return_book(books, "1984") is True
     assert return_book(books, "1984") is False
     assert borrow(books, "1984") is True
