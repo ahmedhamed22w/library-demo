@@ -17,3 +17,9 @@
     - sections_present:
         file: docs/report.md
         sections: [Introduction, Design, Testing]
+- id: R4
+  title: Return workflow
+  owner: Omar
+  check:
+    - file_exists: app/returns.py
+    - tests_pass: tests/test_returns.py
